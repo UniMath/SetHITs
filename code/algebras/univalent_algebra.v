@@ -16,7 +16,7 @@ Section Semantics.
            (prod_C : BinProducts C)
            (coprod_C : BinCoproducts C)
            (el : ∏ (T : hSet) (t : T) (G : C ⟶ C), G ⟹ constant_functor C C (F T)).
-  
+
   Definition sem_poly
              (P : poly_code)
     : C ⟶ C.
@@ -53,7 +53,7 @@ Section Semantics.
   Definition sem_endpoint
              {A P Q : poly_code}
              (e : endpoint A P Q)
-    : prealgebra_carrier A ∙ (⟦ P ⟧) ⟹ prealgebra_carrier A ∙ ⟦ Q ⟧.
+    : prealgebra_carrier A ∙ (⟦ P ⟧) ⟹ prealgebra_carrier A ∙ (⟦ Q ⟧).
   Proof.
     induction e as [P | P Q R e₁ IHe₁ e₂ IHe₂
                     | P Q | P Q | P Q | P Q | P Q R e₁ IHe₁ e₂ IHe₂ | P T t | X Y f | ].
